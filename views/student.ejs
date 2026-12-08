@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+<body>
+    <h1>Student Data Here</h1>
+    <table border="2">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Email</th>
+                <th>Operation</th>
+                <th>Update</th>
+            </tr>
+
+         <% result.forEach((student)=>{%>   
+            <tr class="studentdata">
+                <td><%=student.name%></td>
+                <td><%=student.age%></td>
+                <td><%=student.email%></td>
+                <td><a href="/ui/delete/<%= student._id %>"><i class="fa-solid fa-trash"></i>Delete</a></td>
+                <td><a href="/ui/update/<%= student._id %>"><i class="fa-regular fa-pen-to-square"></i>Edit</a></td>
+            </tr>
+            <%})%>
+    </table>
+    <h3 class="adduser"><a href="/add">ADD NEW STUDENT</a></h3>
+
+</body>
+</html>

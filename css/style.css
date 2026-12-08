@@ -1,0 +1,82 @@
+
+body{
+    max-width: 1000px;
+    margin: 0 auto;
+   border: 1px solid black;
+   border-radius: 10px;
+   background-color: skyblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px green;
+
+}
+.formSection input{
+width: 200px;
+ padding: 10px;
+ border-radius: 8px;
+ border: none;
+}
+.formSection button{
+    padding: 10px;
+    background-color: blue;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    font-weight: 700;
+}
+table{
+    border-collapse: collapse;
+    text-align: center;
+     box-shadow: 0 8px 20px brown;
+}
+table th{
+    background-color: blue;
+    color: white;
+    padding: 5px;
+}
+table td{
+    padding: 3px;
+}
+table td a{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+}
+.adduser a{
+    text-decoration: none;
+    color: white;
+    background-color: orangered;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+     box-shadow: 0 8px 20px white;
+}
+.adduser{
+    margin-bottom: 50px;
+}
+
+.adduser a:hover{
+     cursor: pointer;
+     background-color: rgb(134, 73, 51);
+}
+body h3{
+    margin-top: 50px;
+}
+.errorpage a{
+      text-decoration: none;
+    color: white;
+    background-color: orangered;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+     margin-bottom: 50px;
+}
+.studentdata a{
+    padding: 2px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Data</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="formSection">
+    <form action="/ui/update/<%= result._id %>" method="post">
+        <input type="text" placeholder="update name...." value="<%=result.name%>" name="name"><br><br>
+        <input type="text" placeholder="update age..." value="<%=result.age%>" name="age"><br><br>
+        <input type="text" placeholder="update email..." value="<%=result.email%>" name="email" ><br><br>
+        <button>Update Data</button>
+    </form>
+</body>
+</html>
