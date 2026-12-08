@@ -7,7 +7,7 @@ const client = new MongoClient(url);
 const app = express();
 app.set('view engine','ejs')
 
-const publicPath = path.resolve('public');
+const publicPath = path.resolve('css');
 app.use(express.static(publicPath))
 
 app.use(express.urlencoded({extended:false}));
